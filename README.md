@@ -1,5 +1,5 @@
 # 🎬 SubtitleStudio
-
+<video src="[https://github.com/GH0STH4CKER/SubtitleStudio/raw/refs/heads/main/bandicam%202026-12-06%2019-28-56-175%20(1).mp4](https://github.com/GH0STH4CKER/SubtitleStudio/raw/refs/heads/main/bandicam%202026-12-06%2019-28-56-175%20(1).mp4)" controls="controls" style="max-width: 730px;"></video>
 **Free captions for your videos, with no time limit and no subscription.** SubtitleStudio is a Windows desktop app that generates, edits, translates, styles and burns subtitles into your videos. It supports **English and Sinhala**, works **offline** with local AI models, and can also use your own **free Gemini key** for fast cloud transcription.
 
 <p align="center">
