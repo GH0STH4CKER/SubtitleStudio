@@ -30,7 +30,11 @@
 
 <video src="https://github.com/GH0STH4CKER/SubtitleStudio/raw/refs/heads/main/bandicam%202026-12-06%2019-28-56-175%20(1).mp4" controls width="730"></video>
 
-- [Watch direct MP4 (17.1 MB)](https://github.com/GH0STH4CKER/SubtitleStudio/raw/refs/heads/main/bandicam%202026-12-06%2019-28-56-175%20(1).mp4)
+
+
+https://github.com/user-attachments/assets/44857792-2d15-48c4-a5cf-de6936b812ad
+
+
 - [Watch on Dailymotion](https://dai.ly/xc33njm)
 
 ---
