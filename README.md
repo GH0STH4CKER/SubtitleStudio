@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/5418f713-00a1-427e-abed-431400d3e38b
+
+
+
 # 🎬 SubtitleStudio
 
 **Free captions for your videos, with no time limit and no subscription.** SubtitleStudio is a Windows desktop app that generates, edits, translates, styles and burns subtitles into your videos. It supports **English and Sinhala**, works **offline** with local AI models, and can also use your own **free Gemini key** for fast cloud transcription.
