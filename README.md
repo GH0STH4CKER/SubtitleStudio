@@ -42,9 +42,11 @@ Uploading bandicam 2026-12-06 19-28-56-175.mp4…
        wait for the upload, and paste the link GitHub gives you on its own line, instead of the block below.
      ============================================================ -->
 
-[![Watch the full tutorial]([https://www.youtube.com/watch?v=YOUR_VIDEO_ID](https://dai.ly/xc33njm))
+## 📺 Video tutorial
 
-> 🎥 **Full tutorial:** from installing to a finished video with captions. *(Video coming soon.)*
+https://github.com/user-attachments/assets/PASTE-YOUR-UPLOADED-VIDEO-ID-HERE
+
+Prefer Dailymotion? [Watch on Dailymotion](https://dai.ly/xc33njm).
 
 ---
 
