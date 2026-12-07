@@ -28,25 +28,11 @@
 
 ## 📺 Video tutorial
 
-<!-- ============================================================
-     TUTORIAL VIDEO PLACEHOLDER #1: FULL WALKTHROUGH (main video)
+<!-- Drag and drop your compressed .mp4 here and wait for the user-attachments link to finish uploading -->
 
 
-Uploading bandicam 2026-12-06 19-28-56-175.mp4…
 
-
-     OPTION A: YouTube (recommended). Replace YOUR_VIDEO_ID below with the part of the link after "v="
-       Example: https://www.youtube.com/watch?v=dQw4w9WgXcQ  ->  YOUR_VIDEO_ID = dQw4w9WgXcQ
-
-     OPTION B: a video file hosted on GitHub. Edit this README on github.com, drag the .mp4 into the editor,
-       wait for the upload, and paste the link GitHub gives you on its own line, instead of the block below.
-     ============================================================ -->
-
-## 📺 Video tutorial
-
-https://github.com/user-attachments/assets/PASTE-YOUR-UPLOADED-VIDEO-ID-HERE
-
-Prefer Dailymotion? [Watch on Dailymotion](https://dai.ly/xc33njm).
+Prefer Dailymotion? [Watch the walkthrough on Dailymotion](https://dai.ly/xc33njm).
 
 ---
 
