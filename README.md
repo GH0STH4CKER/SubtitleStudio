@@ -20,7 +20,9 @@
      Replace the link below with a screenshot of the new interface.
      Tip: on GitHub, drag the image into the editor (Edit this file) and it will give you a link.
      ============================================================ -->
-<img width="1919" height="1107" alt="SubtitleStudio_SS" src="https://github.com/user-attachments/assets/7b78be38-abbf-4a91-bd8e-734f591d9b85" />
+<!-- old ss<img width="1919" height="1107" alt="SubtitleStudio_SS" src="https://github.com/user-attachments/assets/7b78be38-abbf-4a91-bd8e-734f591d9b85" />-->
+<img width="1920" height="1024" alt="Screenshot of UI" src="https://github.com/user-attachments/assets/a088935d-cb88-43ea-9c58-0ce64d438f2a" />
+
 
 ---
 
@@ -29,6 +31,10 @@
 <!-- ============================================================
      TUTORIAL VIDEO PLACEHOLDER #1: FULL WALKTHROUGH (main video)
 
+
+Uploading bandicam 2026-12-06 19-28-56-175.mp4…
+
+
      OPTION A: YouTube (recommended). Replace YOUR_VIDEO_ID below with the part of the link after "v="
        Example: https://www.youtube.com/watch?v=dQw4w9WgXcQ  ->  YOUR_VIDEO_ID = dQw4w9WgXcQ
 
@@ -36,7 +42,7 @@
        wait for the upload, and paste the link GitHub gives you on its own line, instead of the block below.
      ============================================================ -->
 
-[![Watch the full tutorial](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+[![Watch the full tutorial]([https://www.youtube.com/watch?v=YOUR_VIDEO_ID](https://dai.ly/xc33njm))
 
 > 🎥 **Full tutorial:** from installing to a finished video with captions. *(Video coming soon.)*
 
