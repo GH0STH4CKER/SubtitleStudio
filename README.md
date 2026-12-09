@@ -3,7 +3,7 @@
 **Free captions for your videos, with no time limit and no subscription.** SubtitleStudio is a Windows desktop app that generates, edits, translates, styles and burns subtitles into your videos. It supports **English and Sinhala**, works **offline** with local AI models, and can also use your own **free Gemini key** for fast cloud transcription.
 
 <p align="center">
-  <a href="https://github.com/GH0STH4CKER/SubtitleStudio/releases/latest/download/SubtitleStudio-Setup.exe">
+  <a href="https://github.com/GH0STH4CKER/SubtitleStudio/releases">
     <img src="https://img.shields.io/badge/Download-Windows%20Installer-635BFF?style=for-the-badge&logo=windows&logoColor=white" alt="Download SubtitleStudio for Windows">
   </a>
   <a href="https://github.com/GH0STH4CKER/SubtitleStudio/releases">
@@ -91,7 +91,7 @@ Your Gemini key is stored only on your PC.
 
 ### Windows installer (recommended)
 
-1. Click **Download Windows Installer** above, or [download SubtitleStudio-Setup.exe directly](https://github.com/GH0STH4CKER/SubtitleStudio/releases/latest/download/SubtitleStudio-Setup.exe).
+1. Click **Download Windows Installer** above, or [download SubtitleStudio-Setup.exe directly](https://github.com/GH0STH4CKER/SubtitleStudio/releases).
 2. Run `SubtitleStudio-Setup.exe` and follow the setup instructions.
 3. Launch SubtitleStudio from the Start menu or desktop shortcut.
 
