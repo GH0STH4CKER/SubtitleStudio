@@ -12,6 +12,12 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.microsoft.com/detail/9pns2x0qz6hw?referrer=appbadge&mode=full" target="_blank" rel="noopener noreferrer">
+    <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get SubtitleStudio from the Microsoft Store"/>
+  </a>
+</p>
+
+<p align="center">
   <strong>Windows 10 / 11 · 64-bit · Version 3.4</strong>
 </p>
 
@@ -94,6 +100,12 @@ Your Gemini key is stored only on your PC.
 1. Click **Download Windows Installer** above, or [download SubtitleStudio-Setup.exe directly](https://github.com/GH0STH4CKER/SubtitleStudio/releases).
 2. Run `SubtitleStudio-Setup.exe` and follow the setup instructions.
 3. Launch SubtitleStudio from the Start menu or desktop shortcut.
+
+**Prefer the Microsoft Store?** Get it there with automatic updates:
+
+<a href="https://apps.microsoft.com/detail/9pns2x0qz6hw?referrer=appbadge&mode=full" target="_blank" rel="noopener noreferrer">
+  <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get SubtitleStudio from the Microsoft Store"/>
+</a>
 
 You can also visit the [Releases page](https://github.com/GH0STH4CKER/SubtitleStudio/releases) to see all versions.
 
@@ -330,6 +342,7 @@ The FFmpeg build must include subtitle-rendering support (libass).
 ## 🔗 Links
 
 - **[Download Windows Installer](https://github.com/GH0STH4CKER/SubtitleStudio/releases/latest/download/SubtitleStudio-Setup.exe)**
+- **[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9pns2x0qz6hw)**
 - [All releases](https://github.com/GH0STH4CKER/SubtitleStudio/releases)
 - [Source code](https://github.com/GH0STH4CKER/SubtitleStudio)
 
