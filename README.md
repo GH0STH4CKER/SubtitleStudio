@@ -111,14 +111,6 @@ You can also visit the [Releases page](https://github.com/GH0STH4CKER/SubtitleSt
 
 **Note:** The installer includes the application. Offline speech models are downloaded the first time you use them, so you need an internet connection for that first download. FFmpeg is required for video processing, and the app can offer to download it if it is not found.
 
-<!-- ============================================================
-     TUTORIAL VIDEO PLACEHOLDER #2: INSTALLATION
-     Replace YOUR_INSTALL_VIDEO_ID (same method as the main video above).
-     ============================================================ -->
-
-[![Watch: how to install](https://img.youtube.com/vi/YOUR_INSTALL_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_INSTALL_VIDEO_ID)
-
-> 🎥 **How to install SubtitleStudio.** *(Video coming soon.)*
 
 ### Run from source (optional)
 
